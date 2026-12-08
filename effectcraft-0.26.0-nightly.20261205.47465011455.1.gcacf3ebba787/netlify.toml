@@ -1,0 +1,6 @@
+[build]
+  command = "bash packaging/web/netlify-build.sh"
+  publish = "target/web/dist"
+
+[build.environment]
+  CARGO_BUILD_JOBS = "2"
